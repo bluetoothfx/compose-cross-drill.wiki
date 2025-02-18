@@ -26,11 +26,14 @@ A collection of reusable Composable UI components, including:
 Implements state hoisting for predictable UI behavior. Supports persistent state handling to retain UI state across configuration changes.
 
 ## 📂 Project Structure
-`📂 compose-drill`
- `┣ 📂 data                  `
- `┣ 📂 di                    `
- `┣ 📂 domain                `
- `┣ 📂 navigation            `
- `┣ 📂 ui           `
- `┣ 📂 utils     `
- `┗ StarterApp`
+
+```bash
+📂 compose-drill 
+┣ 📂 data
+┣ 📂 di
+┣ 📂 domain
+┣ 📂 navigation
+┣ 📂 ui
+┣ 📂 utils
+┗ StarterApp
+```
