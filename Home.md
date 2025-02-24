@@ -30,7 +30,7 @@ Implements state hoisting for predictable UI behavior. Supports persistent state
 ## 🌐 Multilingual Support
 Android provides a robust localisation framework, making it seamless to integrate multiple languages. Considering a core feature we have integrated a seamless way of supporting multiple language. You can access the demo implementation and language changing reflection from our drawer menu.
 
-### ## Step 1: Create String Resources
+### Step 1: Create String Resources
 Define your string resources in XML inside the `res/values/` folder.
 
 Default (English) - `res/values/strings.xml`
@@ -47,7 +47,7 @@ French (fr) - `res/values-fr/strings.xml`
     <string name="welcome_message">Bienvenue sur Exercice Compose!</string>
 </resources>
 ```
-Step 2: Using Strings in Jetpack Compose App. Use the stringResource function in your `composables` to retrieve localized strings.
+### Step 2: Using Strings in Jetpack Compose App. Use the stringResource function in your `composables` to retrieve localized strings.
 ```
 @Composable
 fun WelcomeScreen() {
