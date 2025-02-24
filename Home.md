@@ -5,7 +5,7 @@ Compose Drill is an open-source Jetpack Compose project skeleton/template design
 ## 🏗️ MVVM Architecture
 Implements Model-View-ViewModel (MVVM) to separate concerns and improve maintainability. Uses ViewModel to manage UI-related data in a lifecycle-conscious way. We have tried to bring a proper MVVM mechanism that properly works with other layers with respect to Data, Domain and UI layers.
 
-![MVVM Architecture in Compose Drill](https://imgur.com/JbIimOg)
+![MVVM Architecture in Compose Drill](https://i.postimg.cc/CLrH2QHt/MVVM-architecture-1.png)
 
 ## 🏗️ Dependency Injection with Koin
 Utilizes Koin, a lightweight DI framework, for easy and modular dependency management. Supports scoped dependencies and lazy injection.
