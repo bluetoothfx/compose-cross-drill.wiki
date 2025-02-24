@@ -27,6 +27,35 @@ A collection of reusable Composable UI components, including:
 ## 💾 State Management
 Implements state hoisting for predictable UI behavior. Supports persistent state handling to retain UI state across configuration changes. Examples like state hoisting, state restore and other state management things are handled with proper care. Also device orientation reflections are properly addressed in this template.
 
+## Multilingual Support
+Android provides a robust localisation framework, making it seamless to integrate multiple languages. Considering a core feature we have integrated a seamless way of supporting multiple language.
+
+### ## Step 1: Create String Resources
+Define your string resources in XML inside the `res/values/` folder.
+
+Default (English) - `res/values/strings.xml`
+```
+<resources>
+    <string name="app_name">Compose Drill</string>
+    <string name="welcome_message">Welcome to Compose Drill!</string>
+</resources>
+```
+French (fr) - `res/values-fr/strings.xml`
+```
+<resources>
+    <string name="app_name">Exercice Compose</string>
+    <string name="welcome_message">Bienvenue sur Exercice Compose!</string>
+</resources>
+```
+Step 2: Using Strings in Jetpack Compose App
+Use the stringResource function in your composables to retrieve localized strings.
+```
+@Composable
+fun WelcomeScreen() {
+    Text(text = stringResource(id = R.string.welcome_message))
+}
+```
+
 ## 📂 Project Structure
 
 ```bash
