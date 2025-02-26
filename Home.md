@@ -74,3 +74,5 @@ Till this date, we have done so many things, which you can find in our Project s
 * Advanced Linting with Spotless.
 * Analytics
 * Animations
+* Local Storage - Room
+* Navigation using Deeplink
