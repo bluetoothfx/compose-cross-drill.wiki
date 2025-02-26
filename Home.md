@@ -71,5 +71,6 @@ fun WelcomeScreen() {
 ## 💻 Future Works
 Till this date, we have done so many things, which you can find in our Project section of our repo. Though there are still lots of things that will be covered in future releases. Those are listed below,
 * Unit Test
-* Advanced Linting with Spotless
-And so on.
+* Advanced Linting with Spotless.
+* Analytics
+* Animations
